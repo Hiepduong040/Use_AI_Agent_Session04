@@ -1,0 +1,11 @@
+So sánh kết quả của prompt gốc và prompt cải tiến (không dùng bảng)
+Prompt gốc: “Giải thích khái niệm vòng lặp trong lập trình.”
+Phản hồi mẫu: Vòng lặp trong lập trình là một cấu trúc cho phép lặp lại một khối lệnh nhiều lần cho đến khi đáp ứng một điều kiện cụ thể. Có hai loại chính: vòng lặp for (dùng khi biết số lần lặp) và vòng lặp while (d tableùng khi số lần lặp phụ thuộc vào điều kiện). Chúng giúp tự động hóa các tác vụ lặp lại, như tính tổng hoặc xử lý danh sách. Vòng lặp tiết kiệm thời gian và giảm lặp code.
+Đánh giá: Phản hồi giải thích lý thuyết khá rõ nhưng chung chung, thiếu ví dụ minh họa như đoạn code hoặc trường hợp thực tế, nên khó hình dung cách áp dụng, đặc biệt với người mới học. Thuật ngữ như “điều kiện cụ thể” có thể gây khó hiểu, và phản hồi không định hướng cho người mới, làm giảm tính thực tiễn.
+Prompt cải tiến: “Bạn là giảng viên, hãy giải thích khái niệm vòng lặp trong lập trình bằng ngôn ngữ đơn giản, phù hợp cho người mới học, kèm 1 ví dụ minh họa bằng mã Python để in ra các số từ 1 đến 5.”
+Phản hồi mẫu: Vòng lặp trong lập trình là cách để máy tính làm đi làm lại một việc cho đến khi xong. Ví dụ, nếu muốn in số từ 1 đến 5, thay vì viết lệnh in nhiều lần, bạn dùng vòng lặp để tự động hóa. Vòng lặp for trong Python rất dễ dùng. Ví dụ minh họa:
+pythonfor i in range(1, 6):
+    print(i)
+Kết quả: 1, 2, 3, 4, 5. Giải thích: range(1, 6) tạo danh sách số từ 1 đến 5, vòng lặp for lần lượt lấy từng số và in ra.
+Đánh giá: Phản hồi dùng ngôn ngữ đơn giản, dễ hiểu, kèm ví dụ Python cụ thể (in số 1-5) với kết quả và giải thích ngắn gọn. Ví dụ này giúp người mới học hình dung cách áp dụng vòng lặp trong lập trình, tăng tính thực tiễn và phù hợp với trình độ người học.
+So sánh: Prompt cải tiến vượt trội vì xác định vai trò “giảng viên” và đối tượng “người mới học”, đảm bảo ngôn ngữ dễ hiểu. Việc yêu cầu ví dụ Python cụ thể giúp phản hồi có tính ứng dụng cao, cho phép người học chạy code ngay. Prompt gốc thiếu ví dụ và định hướng, dẫn đến giải thích lý thuyết khô khan, khó áp dụng. Bài học: Prompt cần vai trò, ngữ cảnh, và yêu cầu minh họa cụ thể để nhận phản hồi chất lượng.

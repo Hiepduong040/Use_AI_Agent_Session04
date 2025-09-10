@@ -1,0 +1,54 @@
+1. Prompt ban đầu
+
+ “Công cụ nào quản lý công việc tốt nhất?”
+
+Kết quả giả định AI trả lời
+
+Trello tốt cho quản lý công việc nhóm nhờ bảng Kanban.
+
+Notion mạnh vì linh hoạt, có thể ghi chú, quản lý dự án, lưu tài liệu.
+
+Google Keep đơn giản, nhanh cho ghi chú cá nhân.
+
+  Vấn đề:
+
+Trả lời chỉ liệt kê chung chung.
+
+Không có cấu trúc rõ ràng.
+
+Khó so sánh trực tiếp vì thiếu bảng, thiếu phân tích ưu/nhược điểm.
+
+2. Prompt chỉnh sửa
+
+ “So sánh Trello, Notion, Google Keep theo bảng gồm: ưu điểm, nhược điểm, phù hợp với ai.”
+
+Kết quả (theo bảng)
+Công cụ	Ưu điểm	Nhược điểm	Phù hợp với ai
+Trello	- Giao diện Kanban trực quan
+- Dễ quản lý tiến độ
+- Miễn phí cơ bản	- Hạn chế khi cần lưu trữ tài liệu lớn
+- Ít tính năng tùy biến	Nhóm làm dự án, người thích quản lý trực quan
+Notion	- Linh hoạt: ghi chú, quản lý dự án, cơ sở dữ liệu
+- Tích hợp nhiều loại nội dung	- Hơi phức tạp cho người mới
+- Yêu cầu internet ổn định	Sinh viên, nhân viên văn phòng, nhóm cần đa năng
+Google Keep	- Đơn giản, dễ dùng
+- Đồng bộ nhanh với Google Account
+- Tốt cho ghi chú nhanh	- Không mạnh về quản lý dự án
+- Khó tổ chức nhiều thông tin	Người dùng cá nhân, ghi chú hằng ngày, ý tưởng nhanh
+3. Nhận xét so sánh hai prompt
+
+Prompt ban đầu:
+
+Ưu điểm: ngắn gọn, dễ đặt câu hỏi.
+
+Nhược điểm: quá mơ hồ, AI trả lời chung chung, khó so sánh trực tiếp.
+
+Prompt chỉnh sửa (so sánh bảng):
+
+Ưu điểm: rõ ràng, có cấu trúc, dễ đối chiếu từng công cụ.
+
+Nhược điểm: yêu cầu dài hơn, nhưng bù lại thông tin có giá trị hơn.
+
+ Prompt hữu ích hơn: Prompt chỉnh sửa
+
+Vì nó chỉ rõ định dạng (bảng) + tiêu chí so sánh (ưu, nhược, phù hợp với ai) → giúp AI trả lời chi tiết, có cấu trúc, dễ dùng cho quyết định thực tế.

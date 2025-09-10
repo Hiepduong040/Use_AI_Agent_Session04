@@ -1,0 +1,98 @@
+Phiên bản 1 — Prompt ban đầu
+
+Prompt:
+"Tóm tắt lợi ích của AI trong giáo dục."
+
+Kết quả AI :
+
+AI giúp cá nhân hóa việc học.
+
+AI hỗ trợ chấm điểm tự động và phản hồi nhanh.
+
+AI dùng để tạo nội dung học tập và trợ giảng (chatbot).
+
+AI hỗ trợ phân tích dữ liệu học tập để cải thiện chương trình.
+
+(Ghi chú: trả lời ngắn, chung chung, ít hoặc không có ví dụ minh họa.)
+
+Phiên bản 2 — Prompt ép Chain-of-Thought (yêu cầu trình bày từng bước)
+
+Prompt:
+`"Hãy tóm tắt lợi ích của AI trong giáo dục theo từng bước:
+
+Liệt kê lĩnh vực AI được áp dụng
+
+Nêu lợi ích cụ thể trong từng lĩnh vực
+
+Đưa ví dụ minh họa ngắn gọn."`
+
+Kết quả AI :
+
+Lĩnh vực AI được áp dụng
+
+Cá nhân hóa học tập (Adaptive learning)
+
+Đánh giá & chấm điểm tự động
+
+Hỗ trợ giảng dạy (chatbot/Virtual TA)
+
+Phân tích học tập (Learning analytics)
+
+Tạo nội dung & tài liệu học (content generation)
+
+Quản lý hành chính & dự báo (scheduling, enrollment)
+
+Lợi ích cụ thể trong từng lĩnh vực
+
+Cá nhân hóa học tập: giúp điều chỉnh tốc độ và nội dung phù hợp từng học sinh → tăng hiệu quả học.
+
+Đánh giá tự động: giảm thời gian chấm điểm, phản hồi nhanh.
+
+Chatbot: hỗ trợ trả lời câu hỏi 24/7, giảm tải cho trợ giảng.
+
+Learning analytics: phát hiện sinh viên có nguy cơ rớt, hỗ trợ can thiệp sớm.
+
+Tạo nội dung: sinh nhanh bài tập, tóm tắt, slides mẫu.
+
+Quản lý hành chính: tự động hóa hành chính, tối ưu lịch học.
+
+Ví dụ minh họa ngắn gọn
+
+Cá nhân hóa: hệ thống gợi ý bài ôn tập cho sinh viên yếu ở chương cụ thể.
+
+Đánh giá: chấm auto bài trắc nghiệm và gửi điểm ngay sau khi nộp.
+
+Chatbot: trả lời câu hỏi “đổi deadline ở đâu” trên LMS.
+
+Analytics: cảnh báo khi sinh viên bỏ buổi học liên tục.
+
+Tạo nội dung: tự sinh 10 câu trắc nghiệm từ một bài đọc.
+
+Quản lý: tự động gửi thông báo thay đổi lịch thi.
+
+(Kết quả có cấu trúc bước-bước, kèm ví dụ ngắn cho mỗi lĩnh vực.)
+
+Phiên bản 3 — Prompt yêu cầu định dạng bảng (trực quan)
+
+Prompt:
+"Hãy tóm tắt lợi ích của AI trong giáo dục, trình bày thành bảng gồm: Lĩnh vực – Lợi ích – Ví dụ minh họa."
+
+Kết quả AI :
+
+Lĩnh vực	Lợi ích	Ví dụ minh họa
+Cá nhân hóa học tập	Điều chỉnh lộ trình, nội dung theo năng lực từng sinh viên	Nền tảng đề xuất bài ôn tập cho sinh viên yếu ở chương cụ thể
+Đánh giá tự động	Tiết kiệm thời gian chấm, phản hồi nhanh	Chấm điểm trắc nghiệm và trả điểm ngay sau khi nộp
+Chatbot / Virtual TA	Hỗ trợ 24/7, giảm tải trợ giảng	Chatbot trả lời câu hỏi thủ tục, link tài liệu
+Learning analytics	Phát hiện sớm sinh viên có nguy cơ, hỗ trợ can thiệp	Báo cáo sinh viên bỏ đăng ký môn hoặc điểm thấp liên tục
+Tạo nội dung học	Sinh câu hỏi, tóm tắt, slide mẫu nhanh	Tạo 10 câu trắc nghiệm từ bài đọc dài
+Quản lý hành chính	Tự động hóa thông báo, tối ưu lịch	Gửi email thay đổi lịch thi tự động tới sinh viên
+
+(Bảng cho phép so sánh trực quan: lĩnh vực ↔ lợi ích ↔ ví dụ.)
+
+Bước 3 — So sánh chất lượng giữa 3 prompt (bảng ngắn)
+Tiêu chí	Prompt ban đầu	Prompt (Chain-of-thought)	Prompt (Bảng)
+Tính cụ thể	Thấp	Trung bình–Cao (có bước rõ)	Cao (rõ ràng, cấu trúc)
+Có ví dụ minh họa	Không/Ít	Có (ngắn, cho từng lĩnh vực)	Có (ngắn, trực quan)
+Dễ đọc/tiếp cận	Cao (rất ngắn) nhưng mơ hồ	Trung bình (có cấu trúc)	Cao (dễ so sánh, tra cứu)
+Hữu dụng cho người dạy/học	Thấp (chung chung)	Cao (giúp hiểu logic & áp dụng)	Rất cao (dùng làm tài liệu/trình bày)
+Actionable (hành động thực tế)	Thấp	Trung bình (có hướng)	Cao (dễ dùng để lập kế hoạch/slide)

@@ -1,0 +1,32 @@
+Bảng so sánh các phương án theo nhiều tiêu chí
+Phương án	Chi phí ước tính (so sánh)	Hiệu quả dự kiến (impact)	Tính khả thi triển khai	Rủi ro đạo đức (bias, minh bạch)	Phức tạp bảo mật & dữ liệu
+Adaptive learning	Cao	Cao (nếu dữ liệu & nội dung tốt)	Trung bình–Khó (cần IT & data)	Cao (dễ gây thiên vị nếu dữ liệu kém)	Cao (nhiều dữ liệu cá nhân, cần pipeline bảo mật)
+Automated grading (MCQ)	Thấp–Trung bình	Trung bình (tiết kiệm thời gian)	Cao (dễ tích hợp cho MCQ)	Trung bình (với bài mở có thể sai)	Trung bình (lưu kết quả, logs)
+Student support chatbot	Thấp	Thấp–Trung bình (giảm tải trợ giảng, tăng trải nghiệm)	Rất cao (triển khai nhanh)	Thấp–Trung bình (tùy phạm vi trả lời)	Thấp–Trung bình (transcripts, logs)
+Mô hình đề xuất (phased hybrid)	Trung bình (phased)	Cao (tổng thể: nhanh hiệu quả + dài hạn)	Cao (bắt đầu dễ, mở rộng có kiểm soát)	Trung bình (quản lý theo giai đoạn)	Trung bình (xây chính sách dần)
+
+(Ghi chú: “Chi phí ước tính” là so sánh tương đối; con số thực phụ thuộc vendor, hạ tầng hiện có.)
+
+Phần kết luận: mô hình tối ưu được chọn & kế hoạch thực hiện (tóm tắt)
+
+Chọn mô hình: Phased hybrid — bắt đầu bằng Student Support Chatbot (hạn chế phạm vi) + pilot Automated grading cho MCQ; chỉ triển khai Adaptive learning sau khi hạ tầng dữ liệu, chính sách bảo mật và audit đã sẵn sàng.
+
+Vì sao phù hợp:
+
+Cân bằng chi phí – hiệu quả – rủi ro: chatbot đem lợi tức nhanh, automated grading giảm tải chấm, adaptive learning đem giá trị lớn nhưng rủi ro & chi phí cao → nên làm sau.
+
+Giai đoạn hóa giúp xây dựng chính sách dữ liệu, năng lực kỹ thuật và kiểm soát đạo đức từng bước.
+
+Kế hoạch 6–12 tháng (tóm tắt checklist thực thi):
+
+Tháng 0: thành lập Ban chỉ đạo, policy & vendor checklist.
+
+Tháng 1–3: pilot chatbot (KPIs & review).
+
+Tháng 2–5: pilot automated grading cho MCQ (KPIs & review).
+
+Tháng 4–6: audit fairness & security; quyết định có pilot adaptive hay không.
+
+Tháng 6–12: nếu go, pilot adaptive cho 1–2 khóa, A/B test, đánh giá.
+
+Sau 9–12 tháng: mở rộng theo kết quả; training & governance; monitoring liên tục.

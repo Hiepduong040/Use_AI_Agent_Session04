@@ -1,0 +1,37 @@
+  Prompt ban đầu
+
+  “Tôi đang phân vân giữa học cao học, đi làm ngay hoặc khởi nghiệp. Hãy so sánh.”
+
+Với prompt này, AI thường chỉ trả lời ưu và nhược điểm chung chung cho 3 lựa chọn → thiếu tính cá nhân hóa và không có phần khuyến nghị rõ ràng.
+
+  Prompt viết lại 
+ 
+“Bạn là cố vấn nghề nghiệp. Tôi đang phân vân giữa 3 lựa chọn: học cao học, đi làm ngay hoặc khởi nghiệp. Hãy so sánh 3 lựa chọn này theo bảng gồm: ưu điểm, nhược điểm, tình huống nào phù hợp nhất. Sau đó, đưa ra khuyến nghị cuối cùng dựa trên giả định: tôi có tài chính hạn chế, thích nghiên cứu, nhưng cũng muốn có kinh nghiệm thực tế.”
+
+  Kết quả giả định AI trả lời
+Bảng so sánh
+Lựa chọn	Ưu điểm	Nhược điểm	Phù hợp khi…
+Học cao học	- Nâng cao kiến thức chuyên sâu
+- Tạo lợi thế học thuật, nghiên cứu
+- Mở rộng mạng lưới học thuật	- Tốn chi phí và thời gian
+- Cơ hội đi làm bị chậm lại	- Có đam mê nghiên cứu
+- Muốn hướng đến học thuật hoặc vị trí cần bằng cấp cao
+Đi làm ngay	- Có thu nhập sớm
+- Tích lũy kinh nghiệm thực tế
+- Xây dựng kỹ năng mềm và mạng lưới công việc	- Có thể thiếu nền tảng chuyên sâu
+- Khó quay lại học toàn thời gian	- Tài chính hạn chế
+- Muốn đi làm để thử sức và có trải nghiệm thực tế
+Khởi nghiệp	- Cơ hội làm chủ, tự do sáng tạo
+- Tiềm năng lợi nhuận cao
+- Học được nhiều kỹ năng cùng lúc	- Rủi ro thất bại cao
+- Cần vốn và khả năng chịu áp lực lớn	- Có ý tưởng khả thi
+- Có mạng lưới hỗ trợ và chấp nhận rủi ro
+Khuyến nghị cuối cùng 
+
+Với tình huống tài chính hạn chế, thích nghiên cứu, nhưng cũng muốn có kinh nghiệm thực tế, hướng đi hợp lý là:
+
+Ưu tiên đi làm ngay: vì có thể giải quyết vấn đề tài chính trước, đồng thời tích lũy kinh nghiệm thực tế.
+
+Sau một thời gian làm việc, có thể quay lại học cao học với định hướng nghiên cứu rõ ràng hơn (thậm chí được công ty hỗ trợ học phí).
+
+Khởi nghiệp chỉ nên cân nhắc sau khi đã có vốn và kinh nghiệm thực tế, tránh rủi ro tài chính khi còn hạn chế.

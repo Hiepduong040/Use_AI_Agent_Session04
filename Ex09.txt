@@ -1,0 +1,16 @@
+ “Bạn là cố vấn khởi nghiệp. Tôi muốn mở startup trong lĩnh vực công nghệ, cân nhắc giữa SaaS, E-commerce và dịch vụ tư vấn. Giả định: vốn nhỏ, muốn mở rộng nhanh, ít nhân lực. Yêu cầu:
+
+Liệt kê ưu – nhược điểm từng mô hình.
+
+Đưa đề xuất cụ thể: nên chọn mô hình nào, giải thích lý do.
+
+Lập lộ trình khởi nghiệp 6–12 tháng đầu (các giai đoạn chính: nghiên cứu thị trường, phát triển sản phẩm, thử nghiệm, mở rộng).
+
+Trình bày kết quả thành bảng so sánh rõ ràng các mô hình theo tiêu chí: chi phí, tốc độ mở rộng, yêu cầu nhân lực, rủi ro, tiềm năng lợi nhuận.”**
+
+🔹 Kết quả mẫu  
+Bảng so sánh 3 mô hình
+Mô hình	Chi phí ban đầu	Tốc độ mở rộng	Yêu cầu nhân lực	Rủi ro chính	Tiềm năng lợi nhuận
+SaaS (phần mềm dịch vụ)	Trung bình – Cao (phát triển sản phẩm, hạ tầng cloud)	Cao (nếu sản phẩm thành công, dễ nhân rộng toàn cầu)	Ít–trung bình (team dev + support)	Sản phẩm khó thành công nếu không tìm được market fit, cạnh tranh cao	Rất cao, recurring revenue bền vững
+E-commerce (bán hàng trực tuyến)	Thấp–trung bình (cần kho hàng/đối tác dropshipping, nền tảng bán)	Trung bình (phụ thuộc marketing, logistics)	Ít (1–2 người khởi đầu, outsource logistics)	Cạnh tranh khốc liệt, biên lợi nhuận thấp	Trung bình, phụ thuộc vào niche
+Dịch vụ tư vấn công nghệ	Thấp (chủ yếu chi phí marketing + kỹ năng)	Thấp–trung bình (tăng trưởng phụ thuộc số chuyên gia)	Cao (chất lượng phụ thuộc chuyên gia, khó scale nhanh)	Phụ thuộc cá nhân sáng lập, khó mở rộng thành hệ thống	Trung bình, lợi nhuận tốt nhưng giới hạn theo số khách hàng phục vụ

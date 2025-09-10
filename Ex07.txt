@@ -1,0 +1,155 @@
+Bước 1 — Prompt ban đầu
+
+Prompt:
+"Hãy hướng dẫn cách chuẩn bị một workshop cho sinh viên năm nhất."
+
+Bước 2 — Kết quả và chỉnh prompt
+
+Kết quả AI giả định:
+
+Xác định mục tiêu và nội dung workshop.
+
+Lên lịch, địa điểm, mời giảng viên/diễn giả.
+
+Chuẩn bị tài liệu, slide, bài tập thực hành.
+
+Quảng bá, đăng ký, chuẩn bị thiết bị ngày tổ chức.
+
+Thực hiện workshop và gửi form phản hồi.
+
+Vấn đề với kết quả trên: thiếu phân công nhân sự cụ thể, danh sách công cụ hỗ trợ chi tiết và cách đánh giá (metrics/form mẫu). Ngoài ra chưa theo dạng checklist từng bước để thực thi.
+
+Prompt chỉnh (bổ sung yêu cầu):
+"Bạn là chuyên gia tổ chức workshop cho giáo dục đại học. Hãy hướng dẫn chi tiết cách chuẩn bị một workshop cho sinh viên năm nhất. Yêu cầu: (1) trình bày **dưới dạng checklist từng bước**, (2) **phân công nhân sự** rõ ràng (vai trò + nhiệm vụ), (3) liệt kê **công cụ & thiết bị** cần dùng (phần mềm và phần cứng), (4) nêu **cách đánh giá** hiệu quả (mẫu câu hỏi feedback + metrics đo lường). Mỗi bước trong checklist nên ghi rõ ai chịu trách nhiệm và thời hạn thực hiện."
+
+Bước 3 — Kết quả cuối (theo prompt chỉnh) — Checklist từng bước
+
+Mục tiêu workshop (ví dụ): Giới thiệu kỹ năng học tập đại học và kỹ năng mềm cho sinh viên năm nhất (90–120 phút).
+
+Pre-planning (3–4 tuần trước)
+
+ Xác định mục tiêu & đối tượng — Trách nhiệm: Trưởng dự án — Deadline: 3–4 tuần trước
+
+Ghi rõ mục tiêu học thuật & kết quả mong muốn (ví dụ: sinh viên biết 5 kỹ thuật ghi chép hiệu quả).
+
+ Xây dựng nội dung & kịch bản (outline) — Trách nhiệm: Chủ đề lead + giảng viên — Deadline: 3 tuần trước
+
+Liệt kê các module, thời lượng từng phần, hoạt động tương tác, tài liệu cần phát.
+
+ Dự toán ngân sách & nguồn lực — Trách nhiệm: Trưởng dự án — Deadline: 3 tuần trước
+
+Bao gồm phí in ấn, thiết bị thuê, quà tặng (nếu có), ăn uống.
+
+Phân công nhân sự (gồm vai trò và nhiệm vụ)
+
+ Trưởng dự án / trưởng nhóm — lập kế hoạch tổng, liên hệ đối tác, giám sát tiến độ.
+
+ Chủ đề lead (giảng viên/facilitator) — xây nội dung, chuẩn bị slide, dẫn dắt session.
+
+ Trợ giảng / moderator (1–2 người) — hỗ trợ tương tác, quản câu hỏi, điều phối breakout.
+
+ Kỹ thuật viên (1 người) — kiểm tra âm thanh, máy chiếu, livestream/ghi hình.
+
+ Marketing/đăng ký — tạo form đăng ký, quảng bá trên nhóm/sinh viên, quản lý danh sách tham gia.
+
+ Logistics — chuẩn bị phòng, tài liệu in, nước uống, biển hướng dẫn.
+
+ Đánh giá & hậu cần — soạn form feedback, thu thập dữ liệu, làm báo cáo sau workshop.
+
+Công cụ & thiết bị hỗ trợ
+
+ Phần mềm họp/stream: Zoom / Google Meet / Microsoft Teams (chọn 1) — kỹ thuật viên chịu trách nhiệm.
+
+ Công cụ tương tác: Miro / Jamboard / Mentimeter / Kahoot để poll và hoạt động tương tác.
+
+ Quản lý dự án: Trello / Notion để phân công công việc và theo dõi tiến độ.
+
+ Form đăng ký & feedback: Google Forms / Typeform.
+
+ Thiết bị phần cứng: máy chiếu, micro, loa, laptop back-up, cáp nối, ổ điện di động.
+
+ Tài liệu: slide (PDF), handout in/điện tử, mã nguồn hoặc data mẫu nếu cần.
+
+Chuẩn bị nội dung & tài liệu (2 tuần trước)
+
+ Soạn slide & handout — Chủ đề lead — kèm link tham khảo/worksheet.
+
+ Thiết kế hoạt động tương tác (group exercise, ice-breaker, case study) — Trợ giảng + Chủ đề lead.
+
+ Tạo form đăng ký & gửi thông báo — Marketing — thu địa chỉ email, ngành học, mong muốn học.
+
+Kiểm tra & rehearsal (3–5 ngày trước)
+
+ Test kỹ thuật toàn bộ — Kỹ thuật viên + Host — âm thanh, camera, chia phòng, trình chiếu.
+
+ Trial run (dry-run) — Toàn bộ nhân sự chính — chạy thử kịch bản, thời gian, chuyển phần.
+
+ Chuẩn bị dự phòng — laptop dự phòng, copy slide offline, link dự phòng cho livestream.
+
+Ngày tổ chức — Checklist ngày D-day
+
+ Setup phòng & thiết bị (60–90 phút trước) — Logistics + Kỹ thuật viên.
+
+Kiểm tra micro, loa, ánh sáng, chỗ ngồi, biển hướng dẫn.
+
+ Đăng ký check-in & phát tài liệu — Marketing/Logistics.
+
+ Brief team 15 phút trước bắt đầu — nắm vai trò, kịch bản, xử lý tình huống.
+
+ Bắt đầu đúng giờ — Host/Chủ đề lead — giới thiệu mục tiêu, lịch trình.
+
+ Điều phối tương tác — Trợ giảng: quản lý Q&A, breakout, thu bài tập ngắn.
+
+ Ghi hình / ghi âm (nếu cần) — Kỹ thuật viên.
+
+ Kết thúc & call-to-action — gửi link tài liệu, thông báo form feedback, thông tin liên hệ.
+
+Đánh giá & thu thập dữ liệu (ngay sau sự kiện)
+
+ Gửi form feedback trong 24 giờ — Đánh giá & Marketing.
+
+Mẫu câu hỏi (gợi ý):
+
+Bạn đánh giá nội dung workshop ở mức nào? (1–5)
+
+Hoạt động tương tác có hữu ích không? (1–5)
+
+Điều gì bạn muốn cải thiện? (text)
+
+Bạn có muốn tham gia workshop tiếp theo không? (Yes/No)
+
+ Thu thập attendance & engagement data — số người đăng ký vs tham dự, số câu hỏi, số tài liệu tải xuống.
+
+ Phân tích kết quả & báo cáo — Trưởng dự án + Đánh giá — tóm tắt điểm mạnh, điểm cần cải thiện, đề xuất cho lần sau.
+
+Metrics đo lường hiệu quả (KPIs)
+
+ Tỉ lệ tham gia so với đăng ký ≥ X% (ví dụ 60–80%).
+
+ Điểm hài lòng trung bình (survey) ≥ 4/5.
+
+ % người trả lời “có muốn tham gia tiếp” ≥ 50%.
+
+ Tỉ lệ hoàn thành bài tập / hoạt động nhóm (nếu có) ≥ 70%.
+
+Follow-up & tối ưu (1 tuần sau)
+
+ Gửi tài liệu & recording cho người tham gia — Marketing.
+
+ Họp rút kinh nghiệm (retrospective) — Toàn team — ghi lessons learned & cập nhật checklist cho lần sau.
+
+ Cập nhật template & checklist dựa trên phản hồi để tái sử dụng.
+
+Mẫu timeline ngắn (ví dụ cho workshop 2 giờ)
+
+3–4 tuần trước: xác định mục tiêu, phân công nhân sự, dự toán.
+
+2 tuần trước: hoàn thiện nội dung, tạo form đăng ký.
+
+1 tuần trước: quảng bá, đóng đăng ký sơ bộ.
+
+3–5 ngày trước: test kỹ thuật, rehearsal.
+
+D-day: setup 90 phút, bắt đầu đúng giờ, thu feedback.
+
+24–72 giờ sau: gửi recording & form feedback, họp rút kinh nghiệm.

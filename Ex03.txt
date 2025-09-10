@@ -1,0 +1,44 @@
+Vòng 1: Prompt ban đầu và phân tích
+Prompt ban đầu: “Giới thiệu về AI.”
+Phản hồi:
+Trí tuệ nhân tạo (AI) là lĩnh vực khoa học máy tính tập trung vào việc tạo ra các hệ thống có khả năng thực hiện nhiệm vụ thông minh như con người. AI bao gồm các công nghệ như học máy (machine learning), xử lý ngôn ngữ tự nhiên, và thị giác máy tính. Nó được ứng dụng trong nhiều lĩnh vực, từ trợ lý ảo như Siri đến xe tự lái. AI giúp tự động hóa công việc và cải thiện hiệu quả.
+Phân tích điểm chưa đầy đủ:
+
+Quá chung chung: Phản hồi chỉ định nghĩa tổng quan và liệt kê các công nghệ AI mà không đi sâu vào chi tiết cụ thể, như cách AI hoạt động hoặc ứng dụng trong một lĩnh vực nhất định. Điều này làm phản hồi thiếu trọng tâm và không hữu ích cho mục đích cụ thể.
+Thiếu ví dụ cụ thể và ứng dụng thực tế: Không có ví dụ minh họa (như một hệ thống AI cụ thể) hoặc ứng dụng trong đời sống, khiến người mới học khó hình dung cách AI được sử dụng trong thực tế.
+
+Prompt chỉnh sửa (Vòng 1):
+"Bạn là một chuyên gia công nghệ, hãy giới thiệu về AI trong lĩnh vực giáo dục, tập trung vào cách AI hỗ trợ học tập, kèm theo một ví dụ cụ thể tại Việt Nam. Trình bày dưới dạng gạch đầu dòng, giới hạn trong 150 từ."
+Kết quả mới (mô phỏng):
+
+AI trong giáo dục: AI hỗ trợ cá nhân hóa học tập, tự động chấm bài, và cung cấp tài liệu học phù hợp.
+Cách hoạt động: AI phân tích dữ liệu học tập để gợi ý bài học phù hợp với trình độ, như hệ thống học tập thích ứng.
+Ví dụ tại Việt Nam: Ứng dụng ELSA Speak sử dụng AI để giúp sinh viên luyện phát âm tiếng Anh, cải thiện kỹ năng giao tiếp.
+Lợi ích: Tiết kiệm thời gian, tăng hiệu quả học tập, đặc biệt ở vùng thiếu giáo viên.
+Thách thức: Cần kết nối internet ổn định và đào tạo người dùng.
+
+Đánh giá sự cải thiện:
+Prompt chỉnh sửa cải thiện đáng kể so với prompt ban đầu. Việc chỉ định lĩnh vực “giáo dục” và yêu cầu ví dụ tại Việt Nam giúp phản hồi tập trung, cụ thể hơn. Định dạng gạch đầu dòng và giới hạn từ đảm bảo ngắn gọn, dễ đọc. Tuy nhiên, phản hồi vẫn thiếu chi tiết về cách AI hoạt động trong ví dụ (như công nghệ cụ thể của ELSA) và chưa rõ đối tượng người dùng (sinh viên, giáo viên).
+
+Vòng 2: Prompt chỉnh sửa lần 2 và phân tích
+Nhận xét về phản hồi Vòng 1:
+
+Điểm mạnh: Phản hồi tập trung vào giáo dục, có ví dụ cụ thể (ELSA Speak), và định dạng rõ ràng.
+Điểm chưa đầy đủ:
+
+Thiếu chi tiết kỹ thuật: Không giải thích công nghệ AI nào được dùng trong ví dụ (như xử lý ngôn ngữ tự nhiên trong ELSA).
+Không rõ đối tượng: Chưa xác định phản hồi dành cho ai (sinh viên, giáo viên, hay nhà quản lý giáo dục), dẫn đến thiếu sự phù hợp tối ưu.
+
+
+
+Prompt chỉnh sửa (Vòng 2):
+"Bạn là một giảng viên đại học chuyên về AI, hãy giới thiệu về ứng dụng AI trong giáo dục dành cho sinh viên năm nhất ở Việt Nam, đang học môn Công nghệ thông tin. Giải thích ngắn gọn cách AI hỗ trợ học tập (dưới 150 từ), kèm một ví dụ cụ thể sử dụng công nghệ xử lý ngôn ngữ tự nhiên tại Việt Nam. Trình bày dưới dạng gạch đầu dòng, bao gồm: định nghĩa, ví dụ, lợi ích, và lưu ý khi sử dụng."
+Kết quả mới (mô phỏng):
+
+Định nghĩa: AI trong giáo dục dùng công nghệ như xử lý ngôn ngữ tự nhiên (NLP) để cá nhân hóa học tập và hỗ trợ học sinh.
+Ví dụ: ELSA Speak, ứng dụng AI sử dụng NLP để phân tích phát âm tiếng Anh, giúp sinh viên Việt Nam cải thiện giao tiếp.
+Lợi ích: Cá nhân hóa bài học, tiết kiệm chi phí so với gia sư, hỗ trợ sinh viên ở vùng sâu.
+Lưu ý: Cần hướng dẫn sử dụng ứng dụng và kết nối internet ổn định để hiệu quả.
+
+Đánh giá sự cải thiện:
+Prompt Vòng 2 cải tiến hơn Vòng 1 nhờ xác định rõ đối tượng (sinh viên năm nhất học Công nghệ thông tin) và công nghệ cụ thể (NLP), giúp phản hồi phù hợp hơn với trình độ người học. Yêu cầu cấu trúc rõ (định nghĩa, ví dụ, lợi ích, lưu ý) đảm bảo nội dung đầy đủ, dễ hiểu. Phản hồi ngắn gọn, tập trung, và có tính ứng dụng cao hơn, đặc biệt với ngữ cảnh Việt Nam.

@@ -1,0 +1,39 @@
+  Prompt 1 (yêu cầu trình bày các bước suy luận)
+
+  Prompt:
+“Bạn là cố vấn học tập. Giả sử tôi có 3 giờ rảnh mỗi ngày, hãy lập kế hoạch học tập và giải trí cân bằng. Trình bày theo 3 bước suy luận: (1) xác định mục tiêu, (2) phân bổ thời gian, (3) giải thích lý do cho từng hoạt động.”
+
+Kết quả giả định AI trả lời
+
+Xác định mục tiêu:
+
+Dành thời gian củng cố kiến thức để tiến bộ trong học tập.
+
+Giữ tinh thần thoải mái bằng hoạt động giải trí.
+
+Phân bổ thời gian:
+
+1,5 giờ học tập (ôn bài, luyện tập).
+
+1 giờ giải trí nhẹ (đọc sách, nghe nhạc, xem phim).
+
+0,5 giờ vận động hoặc thư giãn.
+
+Giải thích lý do:
+
+Học tập chiếm nhiều nhất để đảm bảo tiến bộ.
+
+Giải trí giữ cho não bộ được nghỉ ngơi, tránh căng thẳng.
+
+Vận động giúp cơ thể khỏe mạnh, tăng khả năng tập trung.
+
+  Prompt 2 (chỉnh để có kết quả trực quan hơn, dạng bảng)
+
+  Prompt:
+“Bạn là cố vấn học tập. Giả sử tôi có 3 giờ rảnh mỗi ngày, hãy lập kế hoạch học tập và giải trí cân bằng. Trình bày trong bảng gồm: Hoạt động – Thời lượng – Lý do.”
+
+Kết quả giả định AI trả lời
+Hoạt động	Thời lượng	Lý do
+Học tập	1,5 giờ	Đảm bảo kiến thức được củng cố, tiến bộ đều đặn.
+Giải trí	1 giờ	Giúp thư giãn đầu óc, tăng động lực học.
+Vận động/Thư giãn	0,5 giờ	Cân bằng sức khỏe thể chất, cải thiện tập trung khi quay lại học tập.

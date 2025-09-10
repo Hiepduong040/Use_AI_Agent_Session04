@@ -1,0 +1,10 @@
+1. Phân tích prompt sai: “Hãy giải thích cái này giúp mình.”
+
+Lý do 1: Thiếu ngữ cảnh → Không rõ “cái này” là gì (một đoạn code, một khái niệm, một bài học, …). AI không thể biết chính xác cần giải thích nội dung nào.
+
+Lý do 2: Thiếu mục tiêu học tập → Không nói rõ giải thích cho ai (người mới, sinh viên, chuyên gia) và để làm gì (hiểu khái niệm, áp dụng thực tế, ôn thi). Vì vậy câu trả lời có thể quá chung hoặc không đúng nhu cầu.
+
+2. Viết lại prompt rõ ràng hơn:
+
+Prompt mới:
+“Bạn là giảng viên công nghệ thông tin. Hãy giải thích khái niệm điện toán đám mây (cloud computing) cho sinh viên năm nhất. Giải thích dưới 150 từ, có một ví dụ minh họa từ đời sống hằng ngày để giúp dễ hiểu.”
